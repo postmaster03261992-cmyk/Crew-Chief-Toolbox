@@ -1,0 +1,10 @@
+Source: KC-135-TASKS_QRL-2.numbers (archive timestamp May 2020; current revision unverified).
+{'Flightline Tasks': 154, 'T.O.': 74, 'Crew Chiefs': 361, 'CommNav': 489, 'Electrics': 438, 'Environmental': 202, 'GAC': 526, 'Hydraulics': 495, 'Jets': 277}
+Total: 3016
+Category-only rows retained as context where applicable; empty rows excluded.
+444 scientific-notation values restored from native numeric values. Original numeric cells may have lost leading zeros or formatting.
+Electrics headers disagree with values: recognizable NSNs assigned to stock number; 11 uncertain rows expose source columns without guessing.
+Hydraulics column 7 is unlabeled; shown separately from Index.
+Some source entries are incomplete; verify all identifiers against authoritative sources.
+No inferred part equivalencies or maintenance guidance.
+6 additional scientific-notation text strings could not be restored reliably; shown as unverified source values, not copyable identifiers.

@@ -1,7 +1,10 @@
-100th Crew Chief Toolbox — unofficial fictional-data demo v1
-Extract ZIP and double-click index.html to preview. For installation and offline cache, host the extracted files on approved HTTPS hosting. For a public DEMO on GitHub Pages, upload these files to a new repository root (not the ZIP); Settings > Pages > Deploy from a branch > main > / (root) > Save. Open published HTTPS URL. No actual deployment is included.
-iPhone: Safari > Share > Add to Home Screen > Open as Web App if shown > Add.
-Android: Chrome > menu > Add to home screen / Install app.
-Windows/Mac: Chrome/Edge > install icon or browser menu > Install app; create shortcut or pin via browser app settings if desired.
-Open once online and confirm offline cache readiness. Browser policies and storage eviction may limit availability.
-No real QRL records are included. No uploads, accounts, analytics or editing UI. Favorite and recently viewed demo IDs remain local; search text is not retained. Do not add actual military references until distribution, hosting, devices, offline caching and revision control have been approved. Public GitHub is not suitable for non-public or controlled data. The prototype is not approved for maintenance. The maintainer must update cache version when releasing changes.
+DA CREW CHIEF BOX v2.2
+
+Upload all files to the root of the existing approved HTTPS host. GitHub Pages: Add file > Upload files, commit, Settings > Pages > main / root. Public hosting exposes library.js to anyone; use only if authorization covers public dissemination.
+Open app online before going offline. Install using Safari Add to Home Screen, Chrome Install app or Edge Apps > Install this site as an app.
+Source: original Numbers workbook, archive timestamp May 2020. This is a read-only reference aid, not approved technical data or an authority to order parts. Verify source references, applicability, and current revision. See audit.txt for known source issues.
+No imports, uploads, analytics or accounts. Favorites and recent IDs are local.
+
+Branding: solid black app icon with white square D, no colored border. Existing repo URL and app identity remain unchanged. If updating an installed copy, close and reopen online; refresh the page, and remove/reinstall the home-screen shortcut if the old icon persists.
+
+New in v2.2: always-visible UTC (Zulu) and local device clocks, 24-hour format and separate dates. Works offline using the device clock; verify device time and timezone settings.
